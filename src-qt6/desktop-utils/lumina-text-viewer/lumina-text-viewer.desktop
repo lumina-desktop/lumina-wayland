@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Text Viewer
+GenericName=Text Viewer
+Comment=Look through the text files of a directory quickly
+Icon=text-x-generic
+Exec=lumina-text-viewer
+Categories=Utility;Viewer;Qt;
+StartupNotify=true
+Keywords=text;viewer;browse;files;

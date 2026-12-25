@@ -1,0 +1,33 @@
+.Dd November 23, 2026
+.Dt LUMINA-TEXT-VIEWER 1
+.Os @PROJECT_VERSION@
+
+.Sh NAME
+.Nm lumina-text-viewer
+.Nd look through the text files of a directory quickly.
+
+.Sh SYNOPSIS
+.Nm
+
+.Sh DESCRIPTION
+.Nm
+is a small viewer for directories which hold many text files.
+Its window has three parts: a directory tree, the list of text files in
+the chosen directory, and the content of the chosen file.
+Moving through the file list with the mouse or the arrow keys shows each
+file at once, without opening a separate window.
+.Pp
+The file list shows files with these endings:
+.Pa .txt , .sh , .md , .pro , .cpp , .h
+and
+.Pa .conf .
+.Pp
+Files are shown only; they cannot be changed.
+To edit a file use
+.Xr lumina-textedit 1 .
+
+.Sh SEE ALSO
+.Xr lumina-textedit 1
+
+.Sh AUTHORS
+.An The Lumina Desktop Project

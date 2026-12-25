@@ -1,0 +1,63 @@
+.Dd November 6, 2017
+.Dt LUMINA-XCONFIG 1
+.Os @PROJECT_VERSION@
+
+.Sh NAME
+.Nm lumina-xconfig
+.Nd graphical utility which manages monitor configurations
+under a Wayland compositor.
+
+.Sh SYNOPSIS
+.Nm
+.Op Fl -reset-monitors
+.Nm
+.Op Fl -mirror-monitors
+.Nm
+.Op Fl -list-profiles
+.Nm
+.Op Fl -apply-profile Ao profile Ac
+
+.Sh DESCRIPTION
+.Nm
+opens the graphical utility for managing monitor configurations.
+It reads and changes the monitor layout with the wlr-output-management
+Wayland protocol, which the compositor must offer.
+The layout saved as the default is also written to the Lumina Wayfire
+configuration file, so that the compositor starts with it.
+.Nm
+offers the ability to drag connected displays and orient them freely.
+It is also easy to select the resolution and rotation from a drop down
+box for each screen.
+The Add Screen tab provides an option to enable a connected monitor that
+is not in use.
+
+.Nm
+Options:
+.Bl -tag -width indent
+.It Ic --reset-monitors
+Reset the monitor configuration to the default profile
+.It Ic --mirror-monitors
+Setup all connected monitors as a single display output.
+This is written to the Lumina Wayfire configuration file and stays in
+effect until a different layout is saved.
+.It Ic --list-profiles
+Return the list of all the currently-known profiles
+.It Ic --apply-profile <profile>
+Apply the given monitor profile (will do nothing if profile does not exist)
+.El
+
+.Sh DEPENDENCIES
+A Wayland compositor which offers the wlr-output-management protocol
+(zwlr_output_manager_v1), such as Wayfire.
+No extra runtime utility is required.
+
+.Sh FILES
+.Bl -tag -width indent
+.It Pa /usr/local/bin/lumina-xconfig
+.It Pa {XDG_CONFIG_HOME}/lumina-desktop/lumina-xconfig.conf
+.It Pa {XDG_CONFIG_HOME}/lumina-desktop/wayfire.ini
+.El
+
+.Sh AUTHORS
+.An Aaron St. John
+.Aq aaron@ixsystems.com

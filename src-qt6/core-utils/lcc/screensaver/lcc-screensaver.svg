@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Icon of lcc-screensaver (Lumina Control Center: screensaver and lock settings).
+  A monitor showing a night sky, with a padlock.
+  Copyright (c) 2026, The Lumina Desktop Project. 3-clause BSD license.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- monitor stand -->
+  <rect x="27" y="45" width="10" height="8" fill="#7f8c8d"/>
+  <rect x="18" y="52" width="28" height="5" rx="2.5" fill="#95a5a6"/>
+  <!-- monitor frame and screen -->
+  <rect x="4" y="7" width="56" height="40" rx="4" fill="#4d5a66"/>
+  <rect x="8" y="11" width="48" height="32" rx="1.5" fill="#152238"/>
+  <!-- moon -->
+  <path d="M27 16 A11 11 0 1 0 38 31 A9 9 0 0 1 27 16 Z" fill="#f6d365"/>
+  <!-- stars -->
+  <circle cx="41" cy="17" r="1.4" fill="#ffffff"/>
+  <circle cx="48" cy="24" r="1.0" fill="#ffffff"/>
+  <circle cx="14" cy="17" r="1.0" fill="#ffffff"/>
+  <circle cx="45" cy="34" r="0.9" fill="#ffffff"/>
+  <!-- padlock -->
+  <path d="M43 44 V38 A7 7 0 0 1 57 38 V44" fill="none" stroke="#1d6fa5" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="38" y="43" width="24" height="18" rx="3" fill="#3daee9" stroke="#1d6fa5" stroke-width="1.5"/>
+  <circle cx="50" cy="50" r="2.4" fill="#ffffff"/>
+  <rect x="49" y="50" width="2" height="6" rx="1" fill="#ffffff"/>
+</svg>

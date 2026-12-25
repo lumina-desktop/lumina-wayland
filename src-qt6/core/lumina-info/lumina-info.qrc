@@ -1,0 +1,7 @@
+<RCC>
+  <qresource>
+    <file>Images/ix_logo.png</file>
+    <file>Images/Lumina-logo.png</file>
+    <file>LICENSE</file>
+  </qresource>
+</RCC>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <path d="M8.5,5L20,3L20,16.5L18.5,16.5L18.5,6.76L10,8.24L10,18.5L8.5,18.5L8.5,5Z" style="fill:url(#_Linear1);fill-rule:nonzero;"/>
+    <ellipse cx="7" cy="18.5" rx="3" ry="2.5" style="fill:url(#_Linear1);"/>
+    <ellipse cx="17" cy="16.5" rx="3" ry="2.5" style="fill:url(#_Linear1);"/>
+    <defs>
+        <linearGradient id="_Linear1" x1="20" y1="3" x2="4" y2="21" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:white;stop-opacity:1"/><stop offset="0.45" style="stop-color:rgb(54,155,255);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(0,128,255);stop-opacity:1"/></linearGradient>
+    </defs>
+</svg>

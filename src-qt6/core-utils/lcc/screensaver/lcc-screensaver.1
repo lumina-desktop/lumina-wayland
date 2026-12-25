@@ -1,0 +1,82 @@
+.Dd November 22, 2026
+.Dt LCC-SCREENSAVER 1
+.Os @PROJECT_VERSION@
+
+.Sh NAME
+.Nm lcc-screensaver
+.Nd configure the screensaver, the screen lock and display power saving.
+
+.Sh SYNOPSIS
+.Nm
+.Op Fl h | -help
+.Op Fl v | -version
+
+.Sh DESCRIPTION
+.Nm
+is part of the Lumina Control Center.
+It sets what happens when the session receives no keyboard or mouse input:
+.Bl -bullet -offset indent
+.It
+The time until the screensaver starts, and the animation it shows.
+.It
+The further time until the screen is locked.
+.It
+The command which locks the screen.
+.It
+The time until the displays are switched off.
+.El
+.Pp
+A change is saved shortly after it is made.
+The running desktop applies the screensaver and lock settings at once.
+The compositor applies the display time at once.
+.Pp
+The screensaver is not a lock.
+The screen is locked by a separate program which uses the session lock
+protocol of the compositor.
+The command must return once the screen is locked and leave the locker
+running in the background.
+For
+.Xr swaylock 1
+this is the
+.Fl f
+option.
+.Pp
+The display time is an option of the Wayfire
+.Dq idle
+plugin, which must be in the plugin list of the Lumina Wayfire configuration.
+The setting is not available outside a Lumina Wayfire session.
+
+.Sh OPTIONS
+.Bl -tag -width indent
+.It Fl h , Fl -help
+Display help on command line options.
+.It Fl v , Fl -version
+Display version information.
+.El
+
+.Sh FILES
+.Bl -tag -width indent
+.It Pa ~/.config/lumina-desktop/desktop/screensaver.conf
+Screensaver start time
+.Pq Va timedelaymin ,
+lock delay
+.Pq Va lockdelaymin
+and animation
+.Pq Va default_plugin .
+.It Pa ~/.config/lumina-desktop/sessionsettings.conf
+Screen locker command
+.Pq Va ScreenLockCommand .
+.It Pa ~/.config/lumina-desktop/wayfire.ini
+Display switch-off time in seconds
+.Pq Va dpms_timeout No in section Va idle .
+.It Pa /usr/local/share/lumina-desktop/screensavers
+The installed screensaver animations.
+.El
+
+.Sh SEE ALSO
+.Xr lcc 1 ,
+.Xr lumina-desktop 1 ,
+.Xr swaylock 1
+
+.Sh AUTHORS
+.An The Lumina Desktop Project

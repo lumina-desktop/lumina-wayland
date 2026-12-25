@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Screensaver and Lock
+Comment=Configure the screensaver, the screen lock and display power saving
+Icon=lcc-screensaver
+Exec=lcc-screensaver
+Categories=Settings;DesktopSettings;Qt;
+StartupNotify=true
+Keywords=screensaver;lock;idle;display;power;blank;animation;

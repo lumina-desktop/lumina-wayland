@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Session Options
+Comment=Configure general session options and preferences
+Icon=configure
+Exec=lcc-session
+Categories=Settings;DesktopSettings;Qt;
+StartupNotify=true

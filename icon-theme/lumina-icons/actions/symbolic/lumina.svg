@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <path d="M12.5,1C17.5,2 15.8,7 16.4,11C16.9,13.6 19.5,13.5 21,11.5C21.5,15 20.5,17 19,18C19,21 16.5,23 12,23C7.5,23 5,21 5,18C3.5,17 2.5,15 3,11.5C4.5,13.5 7.1,13.6 7.6,11C8.6,7 15,6 12.5,1ZM9.6,17.3C8.99,17.3 8.5,18.02 8.5,18.9C8.5,19.78 8.99,20.5 9.6,20.5C10.21,20.5 10.7,19.78 10.7,18.9C10.7,18.02 10.21,17.3 9.6,17.3ZM14.4,17.3C13.79,17.3 13.3,18.02 13.3,18.9C13.3,19.78 13.79,20.5 14.4,20.5C15.01,20.5 15.5,19.78 15.5,18.9C15.5,18.02 15.01,17.3 14.4,17.3Z" style="fill:url(#_Radial1);"/>
+    <defs>
+        <radialGradient id="_Radial1" cx="12" cy="15" r="13" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:white;stop-opacity:1"/><stop offset="0.45" style="stop-color:rgb(255,165,54);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(255,84,0);stop-opacity:1"/></radialGradient>
+    </defs>
+</svg>

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Audio Mixer
+GenericName=Audio Mixer
+Comment=Set the volume of sound devices and applications
+Icon=lumina-mixer
+Exec=lumina-mixer
+Categories=AudioVideo;Audio;Mixer;Qt;
+StartupNotify=true
+Keywords=audio;sound;volume;mixer;mute;speaker;microphone;

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <path d="M2,4L9,4L11,6L20,6L20,9.5L18.5,9.5L18.5,7.5L10.4,7.5L8.4,5.5L3.5,5.5L3.5,16.14L2,20L2,4Z" style="fill:url(#_Linear1);"/>
+    <path d="M5.5,11L23,11L19.5,20L2,20L5.5,11Z" style="fill:url(#_Linear1);"/>
+    <defs>
+        <linearGradient id="_Linear1" x1="23" y1="4" x2="2" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:white;stop-opacity:1"/><stop offset="0.45" style="stop-color:rgb(54,155,255);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(0,128,255);stop-opacity:1"/></linearGradient>
+    </defs>
+</svg>

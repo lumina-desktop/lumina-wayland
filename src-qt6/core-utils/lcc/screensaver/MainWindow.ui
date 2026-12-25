@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>480</width>
+    <height>420</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Screensaver and Lock - Lumina Control Center</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QGroupBox" name="group_screensaver">
+      <property name="title">
+       <string>Screensaver</string>
+      </property>
+      <layout class="QFormLayout" name="formLayout_screensaver">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_start">
+         <property name="text">
+          <string>Start when idle for:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QSpinBox" name="spin_start">
+         <property name="toolTip">
+          <string>Time without keyboard or mouse input before the screensaver starts. It does not start over a fullscreen window.</string>
+         </property>
+         <property name="specialValueText">
+          <string>Never</string>
+         </property>
+         <property name="suffix">
+          <string> minutes</string>
+         </property>
+         <property name="minimum">
+          <number>0</number>
+         </property>
+         <property name="maximum">
+          <number>180</number>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0">
+        <widget class="QLabel" name="label_animation">
+         <property name="text">
+          <string>Animation:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QComboBox" name="combo_animation"/>
+       </item>
+       <item row="2" column="1">
+        <widget class="QLabel" name="label_description">
+         <property name="text">
+          <string/>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QGroupBox" name="group_lock">
+      <property name="title">
+       <string>Screen Lock</string>
+      </property>
+      <layout class="QFormLayout" name="formLayout_lock">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_lock">
+         <property name="text">
+          <string>Lock the screen after a further:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QSpinBox" name="spin_lock">
+         <property name="toolTip">
+          <string>Time after the screensaver start time until the screen is locked. With no delay the screen is locked at once and no animation is shown.</string>
+         </property>
+         <property name="specialValueText">
+          <string>No delay</string>
+         </property>
+         <property name="suffix">
+          <string> minutes</string>
+         </property>
+         <property name="minimum">
+          <number>0</number>
+         </property>
+         <property name="maximum">
+          <number>180</number>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0">
+        <widget class="QLabel" name="label_locker">
+         <property name="text">
+          <string>Screen locker command:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QLineEdit" name="line_locker">
+         <property name="toolTip">
+          <string>The program which locks the screen. It must return once the screen is locked and keep running in the background (the -f option of swaylock).</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QGroupBox" name="group_display">
+      <property name="title">
+       <string>Display Power Saving</string>
+      </property>
+      <layout class="QFormLayout" name="formLayout_display">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_display">
+         <property name="text">
+          <string>Switch the displays off when idle for:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QSpinBox" name="spin_display">
+         <property name="toolTip">
+          <string>Time without keyboard or mouse input before the displays are switched off. Any input switches them on again.</string>
+         </property>
+         <property name="specialValueText">
+          <string>Never</string>
+         </property>
+         <property name="suffix">
+          <string> minutes</string>
+         </property>
+         <property name="minimum">
+          <number>0</number>
+         </property>
+         <property name="maximum">
+          <number>240</number>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <spacer name="verticalSpacer">
+      <property name="orientation">
+       <enum>Qt::Vertical</enum>
+      </property>
+      <property name="sizeHint" stdset="0">
+       <size>
+        <width>20</width>
+        <height>10</height>
+       </size>
+      </property>
+     </spacer>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout_buttons">
+      <item>
+       <widget class="QPushButton" name="push_defaults">
+        <property name="text">
+         <string>Restore Defaults</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="horizontalSpacer">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="push_close">
+        <property name="text">
+         <string>Close</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

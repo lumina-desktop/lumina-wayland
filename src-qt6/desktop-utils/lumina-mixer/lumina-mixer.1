@@ -1,0 +1,55 @@
+.Dd November 23, 2026
+.Dt LUMINA-MIXER 1
+.Os @PROJECT_VERSION@
+
+.Sh NAME
+.Nm lumina-mixer
+.Nd set the volume of sound devices and applications.
+
+.Sh SYNOPSIS
+.Nm
+.Op Fl h | -help
+.Op Fl v | -version
+
+.Sh DESCRIPTION
+.Nm
+is the audio mixer of the Lumina Desktop.
+Its window has three pages:
+.Bl -tag -width "Output Devices"
+.It Output Devices
+Speakers, headphones and other outputs.
+.It Input Devices
+Microphones and other inputs.
+.It Applications
+The programs which are playing sound at the moment.
+.El
+.Pp
+Each line has a mute button and a volume slider.
+A device also has a
+.Dq Default
+choice, which makes it the device that new sound goes to or comes from.
+A change takes effect at once, and the window follows changes made by
+other programs.
+.Pp
+On Linux
+.Nm
+runs
+.Xr pactl 1 ,
+which works with PulseAudio and with PipeWire when its PulseAudio support
+is installed.
+Other operating systems are not supported yet.
+
+.Sh OPTIONS
+.Bl -tag -width indent
+.It Fl h , -help
+Show the help text.
+.It Fl v , -version
+Show the version of
+.Nm .
+.El
+
+.Sh SEE ALSO
+.Xr pactl 1
+
+.Sh AUTHORS
+.An The Lumina Desktop Project

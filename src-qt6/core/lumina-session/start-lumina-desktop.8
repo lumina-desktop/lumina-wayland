@@ -1,0 +1,70 @@
+.Dd March 29, 2017
+.Dt START-LUMINA-DESKTOP 1
+.Os @PROJECT_VERSION@
+.\"-------------------------------------------------------------------
+.Sh NAME
+.Nm start-lumina-desktop
+.Nd Basic binary that starts a new Lumina session for the current 
+user.
+.\"-------------------------------------------------------------------
+.Sh SYNOPSIS
+.Nm
+.Op Fl -session
+.Op Fl -version
+.\"-------------------------------------------------------------------
+.Sh DESCRIPTION
+The
+.Nm
+utility starts a Lumina Desktop session on Wayland.
+Without options it prepares the session environment, copies the default
+Wayfire configuration to
+.Pa $XDG_CONFIG_HOME/lumina-desktop/wayfire.ini
+if the user has none, and then runs the Wayfire compositor with that file.
+A D-Bus session bus is started when none is present.
+.Pp
+The options are as follows:
+.Bl -tag -width indent
+.It Fl -session
+Run as the session supervisor.
+This form is started by the compositor from its configuration, not by the user.
+It starts the desktop process and stops the compositor when the desktop
+process finishes.
+.It Fl -version
+Print the Lumina Desktop version and exit.
+.El
+.\"-------------------------------------------------------------------
+.Sh HELPER PROGRAMS
+The session supervisor starts two optional external programs when they
+are installed.
+Their output is written to
+.Pa $XDG_CONFIG_HOME/lumina-desktop/logs .
+A helper that keeps exiting is not restarted more than three times.
+.Bl -tag -width indent
+.It Xr mako 1
+Shows desktop notifications.
+Without a notification program, notifications are not shown.
+.It wl-clip-persist
+Keeps the clipboard contents after the program that copied them closes.
+.El
+.Pp
+The commands are the settings
+.Va NotificationCommand
+and
+.Va ClipboardCommand
+in
+.Pa $XDG_CONFIG_HOME/lumina-desktop/sessionsettings.conf .
+Another program can be named there, and an empty value turns the helper off.
+.\"-------------------------------------------------------------------
+.Sh EXAMPLES
+.Bl -tag -width indent
+.It start-lumina-desktop
+Start a new Lumina session from a text console.
+.El
+.\"-------------------------------------------------------------------
+.Sh SEE ALSO
+.Xr lumina-desktop.8,
+.Xr lumina-open.1
+.\"-------------------------------------------------------------------
+.Sh AUTHOR
+.An Tim Moore
+.Aq timmoore88@gmail.com
